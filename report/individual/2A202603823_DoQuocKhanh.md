@@ -6,7 +6,7 @@
 - MSSV: 2A202603823
 - Lớp: L3L4 - Track 2
 - Repo bài nộp: https://github.com/dqk2210/K5-L3L4-Track2-DAY18-DoQuocKhanh-2A202603823-Data-Pipelines.git
-- Commit được nộp: Commit mới nhất trên nhánh `main` (gồm code M1–M5, log `pytest` và báo cáo)
+- Commit được nộp: `cf4920b628f4f8b1a429568622463363764eb79c` (code M1–M5 & log `pytest`; commit cập nhật báo cáo đi kèm ngay sau trên nhánh `main`)
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.10, Windows (PowerShell), `pytest==8.4.2`
 
 ## 2. Tóm tắt cách làm
