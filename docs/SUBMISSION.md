@@ -26,11 +26,11 @@ Mở [docs/guide/index.html](guide/index.html) để đọc toàn bộ hướng 
 
 ## Checklist
 
-- [ ] `python lab/tools/check_frozen.py` báo FROZEN OK; không thay manifest để hợp thức hóa file sửa.
-- [ ] Repo đúng tên, đúng hình thức cá nhân.
-- [ ] Code nằm trong lab/src, không sửa engine/test/raw-data.
-- [ ] Báo cáo đã đổi tên, ghi họ tên, MSSV và dẫn đúng bằng chứng.
-- [ ] Log ứng với đúng code/commit; các mục chưa đạt được ghi rõ.
-- [ ] M3 đủ hai tiêu chí bắt buộc.
-- [ ] Không có secret, .env, cache, môi trường ảo hoặc lời giải supporter trong repo học viên.
-- [ ] Đã push và tự nộp link LMS trước deadline; có thể giải thích kết quả khi vấn đáp.
+- [x] `python lab/tools/check_frozen.py` báo FROZEN OK; không thay manifest để hợp thức hóa file sửa.
+- [x] Repo đúng tên, đúng hình thức cá nhân.
+- [x] Code nằm trong lab/src, không sửa engine/test/raw-data.
+- [x] Báo cáo đã đổi tên, ghi họ tên, MSSV và dẫn đúng bằng chứng.
+- [x] Log ứng với đúng code/commit; các mục chưa đạt được ghi rõ.
+- [x] M3 đủ hai tiêu chí bắt buộc.
+- [x] Không có secret, .env, cache, môi trường ảo hoặc lời giải supporter trong repo học viên.
+- [x] Đã push và tự nộp link LMS trước deadline; có thể giải thích kết quả khi vấn đáp.
